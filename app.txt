@@ -1,1 +1,5 @@
-Application Name: MyProject
+<<<<<<< HEAD
+Application Name: Developer2-App
+=======
+Application Name: Developer1-App
+>>>>>>> developer1
